@@ -139,13 +139,19 @@ export const siteConfig = {
       closes: "18:00",
       label: "8:00 AM – 6:00 PM",
     },
-    { days: "Saturday–Sunday", opens: null, closes: null, label: "Closed" },
+    { days: "Saturday", opens: "09:00", closes: "13:00", label: "9:00 AM – 1:00 PM" },
+    { days: "Sunday", opens: null, closes: null, label: "Closed" },
   ],
   openingHoursSpecification: [
     {
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
       opens: "08:00",
       closes: "18:00",
+    },
+    {
+      dayOfWeek: ["Saturday"],
+      opens: "09:00",
+      closes: "13:00",
     },
   ],
   social: {
